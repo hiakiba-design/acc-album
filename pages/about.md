@@ -8,7 +8,7 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="2026-108-1202"}
+{% include feature/jumbotron.html objectid="https://culturecenters.indiana.edu/images/acc-images/acc-history-1999-camp.jpg"%}
 
 {% include feature/nav-menu.html sections="About the Collection;About the ACC" %}
 
