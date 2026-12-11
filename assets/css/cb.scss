@@ -18,7 +18,7 @@ $link-color: {{ site.data.theme.link-color | default: '""' }};
 {% assign color = btn.color | strip %}{% if color != empty %}
 ${{ btn.color_class | slugify }}: {{ color }};{% endif %}
 {% endfor %}
-$theme-colors: () !default;
+$theme-colors: (secondary) !default;
 $theme-colors: map-merge(
   (
     {% for btn in btns %}{% assign color = btn.color | strip %}{% if color != empty %}
