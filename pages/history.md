@@ -16,3 +16,9 @@ In 1991, Asian American activists submitted a proposal for an advocacy dean, as 
 The center officially opened in the fall of 1998, with the missions of the center being carried out by the staff and volunteers of the center. Many of the student staff and volunteers were student activists and leaders in the AAA, many of whom helped the center open prior to 1998. Melanie Castillo-Cullather was chosen as the first director of the ACC, guiding the center's mission and programs, becoming a mentor to many of the students who came through the center. 
 ## Changing Indiana University
 Within five years of opening, the center helped establish the Asian Alumni Association and Asian Pacific American Faculty and Staff Council, giving visibility and pathways for Asian American voices to shape Indiana University. The center also helped found the Asian American Studies (AAST) Program at the university-- former ACC Director, Castillo-Cullather organized a Student-Faculty Asian American Studies Committee in 1999 just a year after the center opened. Fall 2008, the AAST program was formally established-- between 1999 and 2008, efforts were made by the committee to mobilize support for the program, find suitable models, faculty, and funding for the program. Since Spring 2009, an Asian American Studies minor has been offered at Indiana University and AAST classes are open for any student to enroll in. 
+## References
+
+https://culturecenters.indiana.edu/asian-cc/history.html
+https://blogs.iu.edu/bicentennialblogs/2018/08/30/the-road-to-the-asian-culture-center/
+https://www.magbloom.com/science-education/asian-culture-center-celebrates-20-years/
+https://timeline.aast.indiana.edu/program-building.html
