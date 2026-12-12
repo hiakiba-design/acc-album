@@ -23,7 +23,7 @@ For full details of creating your own collection site, visit [CollectionBuilder 
 
 # Contributor
 ## Hikaru Akiba
-Hikaru (she/her) is a Master's student in the Library Science department at Indiana University, specializing in Archives and Records Management. She earned her undergraduate in History at Indiana University in 2026, where she also went to every home Indiana football game and college football playoff match up! She started working at the ACC in 2025, but has felt since stepping foot on campus in 2022 that the ACC was a vital part of Indiana University's student life. 
+Hikaru (she/her) is a Master's student in the Library Science department at Indiana University, specializing in Archives and Records Management. She earned her BA in History at Indiana University in 2026, where she also went to every home Indiana football game and college football playoff match up! She started working at the ACC in 2025, but has felt since stepping foot on campus in 2022 that the ACC was a vital part of Indiana University's student life. 
 
 [LinkedIn](https://www.linkedin.com/in/hikaru-akiba/)
 
