@@ -14,10 +14,10 @@ This site contains a collection of digitized photographs taken at the Asian Cult
 
 # About the Creator
 ## Hikaru Akiba
-{% include feature/image.html objectid="https://hiakiba-design.github.io/repository-hiakiba/IMG_3584_280x376.jpg" width="75" alt="Headshot of Hikaru Akiba" %}
+{% include feature/image.html objectid="https://hiakiba-design.github.io/repository-hiakiba/IMG_3584_280x376.jpg" width="75" caption="Hello! I made this website!" %}
 Hikaru (she/her) is a Master's student in the Library Science department at Indiana University, specializing in Archives and Records Management. She earned her BA in History at Indiana University in 2026, where she also went to every home Indiana football game and college football playoff match up! She started working at the ACC in 2025, but has felt since stepping foot on campus in 2022 that the ACC was a vital part of Indiana University's student life and history. 
 
-[LinkedIn](https://www.linkedin.com/in/hikaru-akiba/)
+<p align=center> [LinkedIn](https://www.linkedin.com/in/hikaru-akiba/)
 
 <!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
 {% include cb/about_the_about.md %} 
