@@ -1,3 +1,5 @@
 field,display_name,btn,hidden,sort_name
 date,Date,,,Date
 album,,true
+subject,,false,true
+location,,false,true
