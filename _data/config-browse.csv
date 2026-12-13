@@ -3,3 +3,4 @@ date,Date,,,Date
 album,,true
 subject,,false,true
 location,,false,true
+event,,true
