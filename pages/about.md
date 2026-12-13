@@ -7,7 +7,7 @@ credits: true
 # Edit the markdown on in this file to describe your collection
 # Look in _includes/feature for options to easily add features to the page
 ---
-{% include feature/jumbotron.html objectid="2026-101-0404" %}
+{% include feature/jumbotron.html objectid="2026-103-1701" %}
 {% include feature/nav-menu.html sections="About the Collection;About the Creator" %}
 # About the Collection
 This site contains a collection of digitized photographs taken at the Asian Culture Center (lovingly called the ACC) or at ACC events. These photographs were found at the center, mainly in large faux-leather bound photo albums, slipped between binders in envelopes, or even on CDs. I had the opportunity to find these photographs after I began working at the ACC as a Student Collections Assistant, helping to transfer the ACC's papers and material recording its 27 year history to the University Archives. As I inventoried and processed through many forgotten boxes in the ACC's closets and attic room, I decided to keep the photo albums at the center. This way, alumni and community members who had attended the ACC in the past could more easily access their memories in addition to being physically in the center. However, I also wondered if there was a way for alumni and community members to access these memories without having to visit the ACC. Additionally, with the shifts in organization at Indiana University, particularly involving the culture centers, I wondered if the center would even permanently exist in the distant future for people to revisit. These considerations helped me conceive of scanning and digitizing the ACC photos to host a collection online. 
