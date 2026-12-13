@@ -1,14 +1,14 @@
 ---
-title: Locations
+title: Albums
 layout: cloud
-permalink: /locations.html
+permalink: /albums.html
 # Default locations page is configured in "_data/theme.yml"
 # leave cloud-fields as "site.data.theme.locations-fields"
 # a cloud visualization will be added below the content in this file
 cloud-fields: site.data.theme.locations-fields
 ---
 
-## Browse Locations
+## Browse Albums
 
-Use this word cloud visualization to browse locations.
+Use this word cloud visualization to browse albums.
 Word size is determined by frequency and all words link to a corresponding collection search.
