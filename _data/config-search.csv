@@ -6,3 +6,4 @@ description,true,true
 subject,true,true
 location,true,false
 album,true,true
+event,true,true
