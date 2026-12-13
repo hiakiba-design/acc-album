@@ -4,6 +4,7 @@ creator,Creator,
 date,Date Created,
 album,Album,true
 description,Description,
+event,Event,true
 subject,Subjects,true
 location,Location
 latitude,Latitude
