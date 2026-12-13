@@ -9,4 +9,4 @@ cloud-stopwords:
 
 ## Browse Events
 
-Example custom cloud page.
+Use this word cloud visualization to browse events. Word size is determined by frequency and all words link to a corresponding collection search.
