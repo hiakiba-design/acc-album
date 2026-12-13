@@ -31,7 +31,7 @@ subjects-stopwords: # boxers;boxing;boxer # set of subjects separated by ;, e.g.
 # ALBUMS PAGE
 #
 album-fields: album
-album-min: 1
+album-min: 
 album-stopwords:
 
 ##########
