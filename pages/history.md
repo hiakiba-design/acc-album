@@ -20,8 +20,8 @@ The center officially opened in the fall of 1998, with the missions of the cente
 Within five years of opening, the center helped establish the Asian Alumni Association and Asian Pacific American Faculty and Staff Council, giving visibility and pathways for Asian American voices to shape Indiana University. The center also helped found the Asian American Studies (AAST) Program at the university-- former ACC Director, Castillo-Cullather organized a Student-Faculty Asian American Studies Committee in 1999 just a year after the center opened. Fall 2008, the AAST program was formally established-- between 1999 and 2008, efforts were made by the committee to mobilize support for the program, find suitable models, faculty, and funding for the program. Since Spring 2009, an Asian American Studies minor has been offered at Indiana University and AAST classes are open for any student to enroll in. 
 ## References
 
-<p><a href="https://culturecenters.indiana.edu/asian-cc/history.html">Ref 1</a></p>
-<p><a href="https://blogs.iu.edu/bicentennialblogs/2018/08/30/the-road-to-the-asian-culture-center/">Ref 2</a></p>
-<p><a href="https://www.magbloom.com/science-education/asian-culture-center-celebrates-20-years/">Ref 3</a></p>
-<p><a href="https://timeline.aast.indiana.edu/program-building.html">Ref 4</a></p>
+<p><a href="https://culturecenters.indiana.edu/asian-cc/history.html">Asian Culture Center. “History of the Asian Culture Center: IU Bloomington.” History of the Asian Culture Center | IU Bloomington.</a></p>
+<p><a href="https://blogs.iu.edu/bicentennialblogs/2018/08/30/the-road-to-the-asian-culture-center/">Fattah, Jenna. “The Road to the Asian Culture Center.” Voices from the IU Bicentennial, 30 Aug. 2018.</a></p>
+<p><a href="https://www.magbloom.com/science-education/asian-culture-center-celebrates-20-years/">Fernando, Christine. “Asian Culture Center Celebrates 20 Years.” Bloom Magazine, 20 May 2019.</a></p>
+<p><a href="https://timeline.aast.indiana.edu/program-building.html">IU Asian American Studies. Past, Present, and Future A Timeline of Asian American Studies at Indiana University.</a></p>
 
